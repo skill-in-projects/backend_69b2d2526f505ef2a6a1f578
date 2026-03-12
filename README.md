@@ -4,7 +4,11 @@
 
 **Application DB Connection String:** `postgresql://db_appdb_69b2d2526f505ef2a6a1f578_user:phVh%5Ej84uXESwfJTLepLKMbLGYOooY%5EI@ep-autumn-shape-an15totl.c-6.us-east-1.aws.neon.tech:5432/AppDB_69b2d2526f505ef2a6a1f578?sslmode=require`
 
-**Swagger API Tester URL:** /swagger
+## Web API
+
+**WebApi URL:** https://webapi69b2d2526f505ef2a6a1f578-production.up.railway.app
+
+**Swagger API Tester URL:** https://webapi69b2d2526f505ef2a6a1f578-production.up.railway.app/swagger
 
 ## Google APIs (Gemini, Maps, Speech-to-Text)
 
